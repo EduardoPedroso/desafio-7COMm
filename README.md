@@ -40,8 +40,8 @@ src/
 1. **Clonar o repositório**:
 
 ```bash
-git clone <repo-url>
-cd <repo-name>
+git clone https://github.com/EduardoPedroso/desafio-7COMm.git
+cd desafio-7COMm
 ```
 
 2. **Configurar o Java e Maven**:
